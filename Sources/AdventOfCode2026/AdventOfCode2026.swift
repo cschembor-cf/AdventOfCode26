@@ -4,7 +4,6 @@
 @main
 struct AdventOfCode2026 {
     static func main() {
-        print(Day1.part1())
-        print(Day1.part2())
+        print(Day2.part1())
     }
 }
