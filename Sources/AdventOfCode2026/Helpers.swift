@@ -16,3 +16,12 @@ func parse(fileName: String) -> [String] {
 
     return content.components(separatedBy: .newlines).filter { !$0.isEmpty }
 }
+
+struct Coordinate: CustomStringConvertible {
+    let x: Int
+    let y: Int
+
+    var description: String {
+        "X: \(x), Y: \(y)"
+    }
+}

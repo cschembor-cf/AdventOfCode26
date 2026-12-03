@@ -12,7 +12,8 @@ let package = Package(
             name: "AdventOfCode2026",
             resources: [
                 .process("Day1/Input.txt"),
-                .process("Day1/TestInput.txt")
+                .process("Day1/TestInput.txt"),
+                .process("Day3/Day3.txt")
             ],
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
